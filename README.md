@@ -1,2 +1,2 @@
-# stock-analysis-pro
-stock analysis
+# Stock Analysis Pro V2
+Python 3.10+ standard library only. Set SEC_USER_AGENT to a real contact name and email with permission. Run `python server.py` and open http://localhost:8000. SEC access requires internet and may be rate limited. US SEC annual filings only; exact ticker preferred. No API key, AI backend, market price feed or trading integration. Nine modules display calculated metrics where supported and explicit missing-data notices otherwise. Reports saved locally in browser, JSON export and browser print. For hosting, use a Python-capable service with start command `python server.py`, HTTPS, access controls and rate limiting before public use. On Android Chrome open HTTPS site and use Add to Home screen if available. Hosting/account setup requires an authorized adult where applicable. No deployment has been performed. Live SEC calls and browser behavior not tested here.
